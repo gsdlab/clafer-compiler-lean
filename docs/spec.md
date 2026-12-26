@@ -88,9 +88,10 @@ Needs: impl, utest
 
 `req~github-tracking~1`
 
-Use public repository issues for contribution and acceptance records. Maintainers
-track Todo, Ready, In Progress and Done in the Project; contributors do not need Project
-access. Tasks describe scope, acceptance criteria, sources/requirements and dependencies.
+Use public repository issues for contribution and acceptance records. Optional
+GitHub Project tracking (Todo, Ready, In Progress and Done) activates when
+configured in `.github/project.json`; contributors and default issue operations
+do not require a Project. Tasks describe scope, acceptance criteria, sources/requirements and dependencies.
 Planning tickets do not trigger implementation. IntentMade registration uses manual
 intake and draft PR publication; deployment configuration and credentials stay
 outside this repository.

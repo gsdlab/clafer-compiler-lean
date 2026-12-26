@@ -17,10 +17,10 @@ For proposed features, describe scope, acceptance criteria, validation, affected
 requirements, source references and dependencies.
 
 Fork the repository and open a pull request from a focused branch. Contributors
-can use GitHub directly; access to the maintainer
-[Project](https://github.com/users/kbak/projects/3) is not required.
-`python3 scripts/tickets.py --help` lists optional issue and board operations; use
-`--no-project` when Project access is unavailable.
+can use public GitHub issues and pull requests directly; GitHub Project board
+tracking is optional (configured in `.github/project.json` when enabled).
+`python3 scripts/tickets.py --help` lists issue and optional board operations;
+`--no-project` skips board calls when a Project is configured.
 
 Link pull requests to their issue with `Closes #N` and describe the behavior and
 validation evidence. Review scope changes explicitly. Mark tasks Done only after

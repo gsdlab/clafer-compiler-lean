@@ -18,9 +18,9 @@ satisfying target. The entries below state which version of that claim is proved
 at each stage.
 
 The declaration links identify accepted compiler main
-[`e8d0d3a`](https://github.com/kbak/clafer-compiler-lean/tree/e8d0d3a48ff073a0fe587cdd196b3159929f4063)
+[`e8d0d3a`](https://github.com/gsdlab/clafer-compiler-lean/tree/e8d0d3a48ff073a0fe587cdd196b3159929f4063)
 and its immutable Clafer Semantics dependency
-[`f00e5da`](https://github.com/kbak/clafer-semantics/tree/f00e5dacb07eed51026f69fcf699683210d394d3).
+[`f00e5da`](https://github.com/gsdlab/clafer-semantics/tree/f00e5dacb07eed51026f69fcf699683210d394d3).
 The [source register](sources.md) owns the pins and accepted language corrections.
 These are selected general theorems, not an inventory of every lemma or example;
 the [qualification inventory](qualification.md#feature-and-evidence-inventory)
@@ -35,8 +35,8 @@ certificate is supplied. Admission preserves the entire input table and its
 certificate. This prevents validation from silently repairing a declaration or
 changing an identity. Admission does not require that the model be satisfiable.
 
-Lean: [`ClaferCompiler.SemanticsBridge.Structural.admission_iff`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Structural.lean#L117) and
-[`ClaferCompiler.SemanticsBridge.Structural.validate_preserves`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Structural.lean#L90).
+Lean: [`ClaferCompiler.SemanticsBridge.Structural.admission_iff`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Structural.lean#L117) and
+[`ClaferCompiler.SemanticsBridge.Structural.validate_preserves`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Structural.lean#L90).
 The equivalence quantifies over certificates: incorrect supplied hierarchy ranks
 can still fail. It covers the effective M1 core, not unrestricted source syntax,
 JSON decoding, or authored defaulting. See the [IR contract](ir.md#proof-trace-and-assumptions).
@@ -50,10 +50,10 @@ position, and gives the returned expression an independent source meaning,
 including undefined results. This connects the backend's input to the model the
 author wrote and prevents a repeated attachment from being silently dropped.
 
-Lean: [`ClaferCompiler.SemanticsBridge.Resolution.elaborate_correspondence`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Resolution.lean#L32) and
-[`ClaferCompiler.SemanticsBridge.Resolution.defaults`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Resolution.lean#L97);
-[`ClaferCompiler.SemanticsBridge.Constraints.denote_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Constraints.lean#L28) and
-[`ClaferCompiler.SemanticsBridge.Constraints.attachments_preserved`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Constraints.lean#L80).
+Lean: [`ClaferCompiler.SemanticsBridge.Resolution.elaborate_correspondence`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Resolution.lean#L32) and
+[`ClaferCompiler.SemanticsBridge.Resolution.defaults`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Resolution.lean#L97);
+[`ClaferCompiler.SemanticsBridge.Constraints.denote_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Constraints.lean#L28) and
+[`ClaferCompiler.SemanticsBridge.Constraints.attachments_preserved`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Constraints.lean#L80).
 These are success guarantees within the [selected static language](architecture.md#feature-matrix).
 They neither prove that every valid document elaborates nor that every possible
 declarative derivation has the same meaning. Typing does not make integer
@@ -71,8 +71,8 @@ capacities has a satisfying target produced by the concrete encoder. Objects,
 containment and reference occurrences correspond: two bag-reference heads with
 the same target remain two heads.
 
-Lean: [`ClaferCompiler.Correctness.Structural.compiled_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/StructuralReferences.lean#L151) and
-[`ClaferCompiler.Correctness.Structural.compiled_complete`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/StructuralCorrectness.lean#L65).
+Lean: [`ClaferCompiler.Correctness.Structural.compiled_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/StructuralReferences.lean#L151) and
+[`ClaferCompiler.Correctness.Structural.compiled_complete`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/StructuralCorrectness.lean#L65).
 Completeness requires a finite source carrier, successful compilation,
 `ObservationScopesFit` for the exact/upper target scopes, and `SourceCountFits`
 for the actual counts and emitted bounds at the selected signed bitwidth.
@@ -90,8 +90,8 @@ An attached constraint holds exactly when its source body is defined and true
 at every original owner. This matters for empty or multiple integer-reference
 targets, quantifiers and inherited attachments, where truth alone is insufficient.
 
-Lean: [`ClaferCompiler.Correctness.ExpressionMeaning.admitted_full_agrees`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/ExpressionPreservation.lean#L271) and
-[`ClaferCompiler.Correctness.ExpressionMeaning.encoded_body_iff`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/ExpressionAttachments.lean#L196).
+Lean: [`ClaferCompiler.Correctness.ExpressionMeaning.admitted_full_agrees`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/ExpressionPreservation.lean#L271) and
+[`ClaferCompiler.Correctness.ExpressionMeaning.encoded_body_iff`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/ExpressionAttachments.lean#L196).
 The premises include valid finite observations within the requested budgets,
 the concrete object/map/scalar layout correspondence, related lexical environments
 and an integer realization extending those observations. Successful source range
@@ -111,10 +111,10 @@ the finite Alloy observations are not substituted for the whole integer domain.
 The converse constructs a satisfying target from a fitting full source model.
 This closes the gap between separate structural and expression proofs.
 
-Lean: [`ClaferCompiler.Correctness.Pipeline.source_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelineSourceSatisfaction.lean#L49),
-[`ClaferCompiler.Correctness.Pipeline.all_source_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelinePresence.lean#L53),
-[`ClaferCompiler.Correctness.Pipeline.source_complete`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelineCompleteness.lean#L42) and
-[`ClaferCompiler.Correctness.Pipeline.constraint_free_complete`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelinePresence.lean#L73). The theorems consume the actual
+Lean: [`ClaferCompiler.Correctness.Pipeline.source_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelineSourceSatisfaction.lean#L49),
+[`ClaferCompiler.Correctness.Pipeline.all_source_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelinePresence.lean#L53),
+[`ClaferCompiler.Correctness.Pipeline.source_complete`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelineCompleteness.lean#L42) and
+[`ClaferCompiler.Correctness.Pipeline.constraint_free_complete`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/PipelinePresence.lean#L73). The theorems consume the actual
 in-memory compiled `Driver.Source.Product`. Integer completeness requires
 `SourceSat`, the concrete `Observes` equations and data-only `Fits`: original
 nonprimitive heads/maps, finite injective labels, scalar identities and ranges,
@@ -132,9 +132,9 @@ expressions, normalized truth is paired with the original formula's strict
 definedness: normalization cannot discard an undefined operand just because a
 Boolean truth calculation would not need it.
 
-Lean: [`ClaferCompiler.SemanticsBridge.Behavioral.normalize_lower_agrees`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Syntax.lean#L94).
+Lean: [`ClaferCompiler.SemanticsBridge.Behavioral.normalize_lower_agrees`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Syntax.lean#L94).
 For arbitrary partial observations, see
-[`ClaferCompiler.SemanticsBridge.Behavioral.Generic.satisfies_iff_normalized`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Formula.lean#L52).
+[`ClaferCompiler.SemanticsBridge.Behavioral.Generic.satisfies_iff_normalized`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Formula.lean#L52).
 Both require the stated traversal-size witness and retain the trace, environment,
 time and source sign. The first uses the total set-observation fragment; the
 second states original definedness explicitly. See
@@ -144,9 +144,9 @@ second states original definedness explicitly. See
 Resolved pattern, transition and modifier expansions also agree with their
 accepted source meanings.
 
-Lean: [`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Patterns.expand_agrees`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L39),
-[`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Transitions.expand_agrees`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L109)
-and [`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Modifiers.expand_agrees`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L151). The first covers the six patterns
+Lean: [`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Patterns.expand_agrees`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L39),
+[`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Transitions.expand_agrees`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L109)
+and [`ClaferCompiler.SemanticsBridge.Behavioral.Surface.Modifiers.expand_agrees`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/SemanticsBridge/Behavioral/Surface.lean#L151). The first covers the six patterns
 in all five scopes; the second retains chain entry/continuation conditions.
 Modifier agreement additionally requires upstream `Structural.Valid`, including
 the inherited reference view. These are resolved reductions, not parser proofs;
@@ -180,8 +180,8 @@ parents, live objects, reference heads, frames and loop; an object cannot be
 renamed independently in each state. The concrete encoder also realizes fitting
 valid source lassos as satisfying targets.
 
-Lean: [`ClaferCompiler.Correctness.Behavioral.compiled_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Correctness.lean#L36) and
-[`ClaferCompiler.Correctness.Behavioral.compiled_complete`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Completion.lean#L17).
+Lean: [`ClaferCompiler.Correctness.Behavioral.compiled_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Correctness.lean#L36) and
+[`ClaferCompiler.Correctness.Behavioral.compiled_complete`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Completion.lean#L17).
 Completeness requires successful compilation, sufficient formula fuel, unique
 identity labels, duplicate-free reference rows, identity-pool/declaration scopes,
 step limits, per-frame `SourceCountFits`, source validity and attachment truth.
@@ -197,7 +197,7 @@ including grouped counting, captures, arithmetic and conditional branches.
 This keeps an undefined source result distinct from a default target value and
 preserves the meaning used by temporal constraints and property commands.
 
-Lean: [`ClaferCompiler.Correctness.Behavioral.Full.Expressions.lower_preserves`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/ExpressionsCorrectness.lean#L64).
+Lean: [`ClaferCompiler.Correctness.Behavioral.Full.Expressions.lower_preserves`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/ExpressionsCorrectness.lean#L64).
 Its premises are successful checked lowering, sufficient fuel, `ModelRows`
 for primitive observations and finite identity/range bounds, and `LexicalRows`
 for the related captured environments. The successful range pass supplies
@@ -215,14 +215,14 @@ to the selected whole property. Assertion failure is classical negation of that
 property, so undefinedness can be a counterexample; it is not strict source
 negation.
 
-Lean: [`ClaferCompiler.Correctness.Behavioral.Full.compiled_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/CompilerCorrectness.lean#L122) and
-[`ClaferCompiler.Correctness.Behavioral.Full.sourceResult_request`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/CompilerMeaning.lean#L46).
+Lean: [`ClaferCompiler.Correctness.Behavioral.Full.compiled_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/CompilerCorrectness.lean#L122) and
+[`ClaferCompiler.Correctness.Behavioral.Full.sourceResult_request`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/CompilerMeaning.lean#L46).
 The direct IR theorem requires the built-in integer declaration and its origin
-proof. [`ClaferCompiler.Correctness.Behavioral.Full.frontend_sound`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendCorrectness.lean#L14) composes successful authored-AST
+proof. [`ClaferCompiler.Correctness.Behavioral.Full.frontend_sound`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendCorrectness.lean#L14) composes successful authored-AST
 elaboration and compilation, deriving primitive existence for a request whose
-model equals the elaborated model. [`ClaferCompiler.Correctness.Behavioral.Full.elaborate_source`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L46)
-retains authored/header derivations; [`ClaferCompiler.Correctness.Behavioral.Full.check_source`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L88) and
-[`ClaferCompiler.Correctness.Behavioral.Full.run_source`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L129) connect successful request construction to the
+model equals the elaborated model. [`ClaferCompiler.Correctness.Behavioral.Full.elaborate_source`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L46)
+retains authored/header derivations; [`ClaferCompiler.Correctness.Behavioral.Full.check_source`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L88) and
+[`ClaferCompiler.Correctness.Behavioral.Full.run_source`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendElaboration.lean#L129) connect successful request construction to the
 assertion index and ordered scenario bodies, owners and spans.
 
 These results cover the explicit full behavioral profile with admitted bounds
@@ -241,7 +241,7 @@ it preserves all live observations while allowing unused identities outside the
 finite inventory. Thus the theorem can start with the original source carrier,
 without replacing infinite integers with Alloy's finite integer universe.
 
-Lean: [`ClaferCompiler.Correctness.Behavioral.Full.frontend_complete_observed`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendCorrectness.lean#L54).
+Lean: [`ClaferCompiler.Correctness.Behavioral.Full.frontend_complete_observed`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Correctness/Behavioral/Full/FrontendCorrectness.lean#L54).
 It requires successful elaboration and compilation, the same elaborated request
 model, primitive origin, source `SourceResult`, `ObservesCompletion` equations
 and `Fits`. The latter bounds identity labels/capacity, scalar observations,
@@ -257,8 +257,8 @@ Successful static and temporal rendering produces text that the repository's
 reconstruction parser reads back as the same checked target module. This checks
 that serialization has retained facts, identities, binders, command and scopes.
 
-Lean: [`ClaferCompiler.Backend.Alloy.Text.render_reconstructs`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Backend/Alloy/Print.lean#L164) and
-[`ClaferCompiler.Backend.Alloy.Temporal.Text.render_reconstructs`](https://github.com/kbak/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Backend/Alloy/Temporal/Print.lean#L122).
+Lean: [`ClaferCompiler.Backend.Alloy.Text.render_reconstructs`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Backend/Alloy/Print.lean#L164) and
+[`ClaferCompiler.Backend.Alloy.Temporal.Text.render_reconstructs`](https://github.com/gsdlab/clafer-compiler-lean/blob/e8d0d3a48ff073a0fe587cdd196b3159929f4063/ClaferCompiler/Backend/Alloy/Temporal/Print.lean#L122).
 They assume a successful rendering call; total successful renderability and
 correspondence of that parser with the external Alloy grammar/meaning are not
 proved. See [static text](alloy-text.md#proved-boundary-and-review-obligation)
@@ -270,10 +270,10 @@ The declarations above are compiler-specific Lean theorems. Clafer Semantics
 owns the independent source meanings and reusable semantic lemmas, including
 structural admission, model correspondence and signed temporal laws. Those
 upstream results do not themselves establish correctness of this Alloy compiler.
-The [companion semantics guide](https://github.com/kbak/clafer-semantics/blob/c183c1c2e4cc22cc9f41ea78733a20fc3610b50b/docs/proved-properties.md)
+The [companion semantics guide](https://github.com/gsdlab/clafer-semantics/blob/c183c1c2e4cc22cc9f41ea78733a20fc3610b50b/docs/proved-properties.md)
 explains those results, with their focused contracts in the pinned
-[semantic architecture](https://github.com/kbak/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/architecture.md)
-and [behavioral qualification](https://github.com/kbak/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/behavioral-qualification.md).
+[semantic architecture](https://github.com/gsdlab/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/architecture.md)
+and [behavioral qualification](https://github.com/gsdlab/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/behavioral-qualification.md).
 Here, as upstream, *soundness* preserves satisfaction, *bounded completeness*
 requires the stated representation/capacity conditions, and *definedness* is
 separate from truth. Source signed negation need not be classical complementation
@@ -330,7 +330,7 @@ are complete or the proofs state the right properties.
 | Semantic assurance | This project supplies kernel-checked admission, elaboration and preservation results against independent meanings, with explicit assumptions. The inspected Haskell reference pipeline does not supply an equivalent proof chain. This does not measure overall defect rates. |
 | Executable correctness | Parser recognition, JSON decoding correspondence, generated native code, emitted-text interpretation and solving remain tested boundaries. No end-to-end verified executable claim follows. |
 | Language coverage | Haskell supports a wider language. This compiler keeps the static and behavioral profiles explicit, including their different inheritance/arithmetic admission and documented source-policy departures. |
-| Performance | Measurements apply to the recorded candidate, input corpus and host. The [benchmark method](qualification.md#measurements-and-replay) separates compiler costs from solving; the [native optimization measurements](https://github.com/kbak/clafer-compiler-lean/issues/50) retain results and their source identities. |
+| Performance | Measurements apply to the recorded candidate, input corpus and host. The [benchmark method](qualification.md#measurements-and-replay) separates compiler costs from solving; the [native optimization measurements](https://github.com/gsdlab/clafer-compiler-lean/issues/50) retain results and their source identities. |
 | Reliability in use | Field defect rates, long-term maintenance costs, adversarial robustness and user outcomes have not been measured. |
 
 <a id="use-for-other-projects"></a>

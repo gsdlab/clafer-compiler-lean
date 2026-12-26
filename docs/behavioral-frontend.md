@@ -149,7 +149,7 @@ parent at its births; globals observe the permanent root at zero. Generated
 parent or root for the complete RHS. `equalClosed` retains a collection with zero
 outer lexical slots, so generated capture slots cannot bind authored names.
 Authored nested binders and temporal conditions remain intact. This preserves the
-[accepted `Box` counterexample](https://github.com/kbak/clafer-semantics/blob/a18890612e38872f3fb5842ed323042aea34e1ed/docs/behavioral-initializers.md):
+[accepted `Box` counterexample](https://github.com/gsdlab/clafer-semantics/blob/a18890612e38872f3fb5842ed323042aea34e1ed/docs/behavioral-initializers.md):
 the disappearance of `Box` must not turn its original RHS next condition into
 child-context cancellation. `this`, `parent`, `root` and sibling lookup retain
 that same original environment.
@@ -633,7 +633,7 @@ For example, with `abstract Val -> integer 0..3 := together 1`, a globally empty
 initial collection passes and a later first head may have value `7`. Substituting
 `each` rejects that birth. The aggregate bound still applies in every state.
 
-The [upstream classification and lowering contract](https://github.com/kbak/clafer-semantics/blob/1749f3e62c22fc3903145897681d14c36169bdf5/docs/behavioral-initializers.md)
+The [upstream classification and lowering contract](https://github.com/gsdlab/clafer-semantics/blob/1749f3e62c22fc3903145897681d14c36169bdf5/docs/behavioral-initializers.md)
 supplies the independent meaning. The pinned Haskell rich/core grammar has an
 initializer operator and RHS, with no explicit selection. The compiler extends
 its existing token parser and native classifier and reuses its certified guarded

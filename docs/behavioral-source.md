@@ -6,7 +6,7 @@ composes the [authored frontend](behavioral-frontend.md),
 serializer. The [behavioral matrix](behavioral.md#complete-feature-and-evidence-matrix)
 retains the full qualification obligations. Source-workflow acceptance is recorded
 in the
-[integration review](https://github.com/kbak/clafer-compiler-lean/issues/79);
+[integration review](https://github.com/gsdlab/clafer-compiler-lean/issues/79);
 [main integration](qualification.md#main-integration) requalifies the final pin.
 
 The explicit extension `behavioral-abstract-multiplicity/1` uses these same
@@ -345,7 +345,7 @@ Concrete local bounds, effective groups and inherited view scopes remain checked
 The exact `inherited-set` counterexample has source
 `Target; abstract Ref -> Target; port : Ref 2..2` (one declaration per line),
 one root, one `Target` and two `port` heads sharing that target. Accepted upstream
-[`Structural.Keys`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Structural.lean)
+[`Structural.Keys`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Structural.lean)
 requires distinct targets in the concrete containment fiber. The source observer
 reports `violated`; both the Lean target and released Haskell 0.5.8 reject the
 exact observation at the supplied bounds. The regression requires agreement on
@@ -416,7 +416,7 @@ and unsupported admission are not satisfiability verdicts.
 
 The following reference limitations are retained against
 `dbc06d37ef23eb9186d1016e3bf678858621e92d`. They do not change accepted source meaning.
-The [initializer qualification](https://github.com/kbak/clafer-compiler-lean/issues/127)
+The [initializer qualification](https://github.com/gsdlab/clafer-compiler-lean/issues/127)
 supplies the reviewed source expectations; release comparison acceptance requires
 independent review.
 

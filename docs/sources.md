@@ -21,10 +21,10 @@ no Haskell code or fixtures are redistributed.
 
 | Source | Revision/profile | Role and license |
 | --- | --- | --- |
-| [Clafer Semantics](https://github.com/kbak/clafer-semantics/tree/486db69a533f4ec66fd763cc1bac47e402dc8e76) | `486db69a533f4ec66fd763cc1bac47e402dc8e76` | Installed Lake dependency; [MIT, Kacper Bak](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/LICENSE). The manifest retains this commit and its inherited dependencies. |
+| [Clafer Semantics](https://github.com/gsdlab/clafer-semantics/tree/486db69a533f4ec66fd763cc1bac47e402dc8e76) | `486db69a533f4ec66fd763cc1bac47e402dc8e76` | Installed Lake dependency; [MIT, Kacper Bak](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/LICENSE). The manifest retains this commit and its inherited dependencies. |
 | [Haskell Clafer release](https://github.com/gsdlab/clafer/tree/dbc06d37ef23eb9186d1016e3bf678858621e92d) | `dbc06d37ef23eb9186d1016e3bf678858621e92d` | Structural and behavioral comparison/compiler/grammar baseline and release corpus; [MIT, GSD Lab and ISD Lab](https://github.com/gsdlab/clafer/blob/dbc06d37ef23eb9186d1016e3bf678858621e92d/LICENSE). External validation only. |
-| Lean and Mathlib | Upstream [toolchain](https://github.com/kbak/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/lean-toolchain): `leanprover/lean4:v4.36.0`; [Mathlib revision](https://github.com/kbak/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/lakefile.toml): `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` | Selected toolchain and inherited Mathlib pin for the [build](build.md) |
-| Alloy | 6.2.0, source `794226dd07b536fe35c5ca44b529417183cd629b`, Java 17+, SAT4J | External validation profile; upstream [runtime/hash/options](https://github.com/kbak/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/scripts/verification/alloy_runtime.py) and [bridge](https://github.com/kbak/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/scripts/verification/AlloyBridge.java) |
+| Lean and Mathlib | Upstream [toolchain](https://github.com/gsdlab/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/lean-toolchain): `leanprover/lean4:v4.36.0`; [Mathlib revision](https://github.com/gsdlab/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/lakefile.toml): `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` | Selected toolchain and inherited Mathlib pin for the [build](build.md) |
+| Alloy | 6.2.0, source `794226dd07b536fe35c5ca44b529417183cd629b`, Java 17+, SAT4J | External validation profile; upstream [runtime/hash/options](https://github.com/gsdlab/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/scripts/verification/alloy_runtime.py) and [bridge](https://github.com/gsdlab/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/scripts/verification/AlloyBridge.java) |
 | IntentBond | `7570ee2513e561384de5cd043903b8e190543bb4` | [Requirements pin](../requirements/intentbond.txt), including native Lean comment annotations |
 
 The [oracle tooling](oracles.md) checks the Alloy distribution SHA-256
@@ -44,7 +44,7 @@ The behavioral planning sources are registered [separately below](#behavioral-so
 The installed semantics pin supplies both the static and behavioral libraries.
 Both comparison profiles use the merged 0.5.8 release registered below. The
 structural producer reuses the accepted semantics-main adapter. Upstream's
-[compiler profile](https://github.com/kbak/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/scripts/verification/compiler_profile.py)
+[compiler profile](https://github.com/gsdlab/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/scripts/verification/compiler_profile.py)
 records archive SHA-256 `cce8e723fce067687ec9434682b445edc364698dece8fdf49d22b8184bde413c`,
 source-tree SHA-256 `d6822ede588ed020045e1630872c186361b61aa6538c64198da1cf2edc4ac0a1`,
 `generic-aeson-0.5.8/1` and `clafer-generation/2`. Its capture/import/runtime and
@@ -83,12 +83,12 @@ Do not relabel historical artifacts as current evidence.
 ## 0.5.8 source and replay boundary
 
 The accepted semantics pin includes the independently reviewed
-[build/exporter](https://github.com/kbak/clafer-semantics/pull/180),
-[temporal let](https://github.com/kbak/clafer-semantics/pull/181) and
-[source/profile adoption](https://github.com/kbak/clafer-semantics/pull/182), plus
-the accepted [release adapter and v2 profile](https://github.com/kbak/clafer-semantics/pull/186).
+[build/exporter](https://github.com/gsdlab/clafer-semantics/pull/180),
+[temporal let](https://github.com/gsdlab/clafer-semantics/pull/181) and
+[source/profile adoption](https://github.com/gsdlab/clafer-semantics/pull/182), plus
+the accepted [release adapter and v2 profile](https://github.com/gsdlab/clafer-semantics/pull/186).
 The compiler uses the accepted
-[super lookup disposition](https://github.com/kbak/clafer-compiler-lean/pull/131).
+[super lookup disposition](https://github.com/gsdlab/clafer-compiler-lean/pull/131).
 The [current behavioral profile](../scripts/oracles/clafer058-profile.json) and
 [corpus](../tests/fixtures/pr113/058-inventory.json) retain their own identities.
 
@@ -157,8 +157,8 @@ not revived by this upgrade.
 ## Choco instance source
 
 The Lake dependency and the comparison tools use the same reviewed semantics
-revision. Its [default capture profile](https://github.com/kbak/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/scripts/verification/compiler_profile.py)
-identifies the 0.5.8 structural Haskell producer. The [nested-abstract guard](https://github.com/kbak/clafer-semantics/pull/210)
+revision. Its [default capture profile](https://github.com/gsdlab/clafer-semantics/blob/486db69a533f4ec66fd763cc1bac47e402dc8e76/scripts/verification/compiler_profile.py)
+identifies the 0.5.8 structural Haskell producer. The [nested-abstract guard](https://github.com/gsdlab/clafer-semantics/pull/210)
 classifies the two out-of-fragment [release models](choco-adapter.md#release-corpus)
 before the solver runs. The upstream 0.6.0 capture profile is opt-in.
 
@@ -190,7 +190,7 @@ external generator-checking profile; it adds no compiler backend or kernel theor
 
 ## Adopted child-default policy
 
-The selected [upstream policy](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/sources.md#current-child-default-policy)
+The selected [upstream policy](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/sources.md#current-child-default-policy)
 makes unannotated children optional (`0..1`) under all keyword groups and numeric
 groups except exactly `0..*`. Numeric `0..*` and absent unrestricted groups give
 `1..1`; explicit child bounds override defaults, and inherited group provenance
@@ -201,17 +201,17 @@ empty-group or counting behavior.
 
 This is an authorized language evolution from SoSyM Appendix 3/Figure 27
 (PDF pp.31–32), not a paper erratum. The
-[historical checkpoint](https://github.com/kbak/clafer-semantics/tree/sosym)
+[historical checkpoint](https://github.com/gsdlab/clafer-semantics/tree/sosym)
 at `8a300bff11af2f458af70d56394f1899815455e9` preserves the paper-era numeric
 `1..1` default with the accepted paper corrections. The coordinated decisions
-are [upstream default evolution](https://github.com/kbak/clafer-semantics/issues/118)
-and [compiler adoption](https://github.com/kbak/clafer-compiler-lean/issues/61).
+are [upstream default evolution](https://github.com/gsdlab/clafer-semantics/issues/118)
+and [compiler adoption](https://github.com/gsdlab/clafer-compiler-lean/issues/61).
 
 ## Resolved structural normalization
 
 The [resolved normalizer](ir.md#resolved-structural-normalization) reuses the
 existing source-to-M1 projection. At the installed semantics pin,
-[`Configuration.Multiplicities` and `StructuralSatisfies`](https://github.com/kbak/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/Clafer/Semantics/Structural.lean)
+[`Configuration.Multiplicities` and `StructuralSatisfies`](https://github.com/gsdlab/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/Clafer/Semantics/Structural.lean)
 justify leaving parentless abstract local slots unrestricted: local multiplicity
 constrains only actual parent fibers. The compiler proves equivalence for the
 same configuration, retaining independent upstream meaning and all identities.
@@ -230,8 +230,8 @@ precedence for bare names. SoSyM Appendix 4, Name resolution rules (legacy D.2,
 e-offprint PDF pp.32–33), instead lists Descendants, Targets, then Ancestors.
 This is a deliberate compiler-language choice, not a claim that the published
 order is erroneous. The decision is tracked in
-[compiler lookup alignment](https://github.com/kbak/clafer-compiler-lean/issues/67),
-following the [source-policy discussion](https://github.com/kbak/clafer-semantics/issues/121).
+[compiler lookup alignment](https://github.com/gsdlab/clafer-compiler-lean/issues/67),
+following the [source-policy discussion](https://github.com/gsdlab/clafer-semantics/issues/121).
 The upstream `sosym` checkpoint remains frozen. Both that checkpoint and the
 current upstream semantics consume resolved expressions and implement neither
 textual name-resolution order; no semantics dependency update is needed here.
@@ -270,7 +270,7 @@ qualified candidate library; the structural capture adapter's dotted-type
 exclusion is kept separate. This is a review candidate, not a new source/tool pin.
 
 The accepted
-[S10 concrete-super disposition](https://github.com/kbak/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/behavioral-structure.md#reuse-and-admitted-domains)
+[S10 concrete-super disposition](https://github.com/gsdlab/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/behavioral-structure.md#reuse-and-admitted-domains)
 retains SoSyM §5.5 and behavioral Definition 1.5's richer domain. Haskell's
 abstract-only filter, authored-parent relocation, primitive-super desugaring and
 plain-name ambiguity rules are not silently adopted. The candidate matrix also
@@ -278,7 +278,7 @@ retains the qualified cycle emitted by this reference revision as a rejected
 source case, not a valid inheritance interpretation.
 
 Accepted upstream
-[initializer inheritance](https://github.com/kbak/clafer-semantics/blob/85875084ebc7b405bb57f0c4a4ee4f9042e5c758/docs/behavioral-initializers.md#production-transport-and-proof-domain)
+[initializer inheritance](https://github.com/gsdlab/clafer-semantics/blob/85875084ebc7b405bb57f0c4a4ee4f9042e5c758/docs/behavioral-initializers.md#production-transport-and-proof-domain)
 preserves resolved original environments, clocks and complete scopes while
 conjoining obligations. It explicitly leaves named lookup to the compiler.
 These facts constrain downstream initializer adoption but do not establish the
@@ -288,8 +288,8 @@ dependency, semantic definition or dependency/license pin.
 
 ## Empty collection extension
 
-The [upstream empty-set decision](https://github.com/kbak/clafer-semantics/issues/134)
-and [compiler adoption](https://github.com/kbak/clafer-compiler-lean/issues/81)
+The [upstream empty-set decision](https://github.com/gsdlab/clafer-semantics/issues/134)
+and [compiler adoption](https://github.com/gsdlab/clafer-compiler-lean/issues/81)
 add `noclafer` to the selected language. This extends SoSyM Appendix 4/Figure 28;
 it is not a correction to a published constructor. The
 [Alloy specification](https://alloytools.org/spec.html), Subtypes and Relational
@@ -307,7 +307,7 @@ documented in [constraint elaboration](constraints.md#empty-collection-literal).
 ## Behavioral empty navigation and warnings
 
 The scoped source amendment `literal-empty-navigation/1`, selected in
-[the navigation and diagnostics task](https://github.com/kbak/clafer-compiler-lean/issues/85),
+[the navigation and diagnostics task](https://github.com/gsdlab/clafer-compiler-lean/issues/85),
 adopts literal-rooted name-chain erasure from
 [`412f610981724bd6a53451189eb8cb98b466a6da`](https://github.com/gsdlab/clafer/commit/412f610981724bd6a53451189eb8cb98b466a6da).
 Its `Intermediate/ResolverName.hs` (`resolveNav`, `fromNoClafer`) removes the
@@ -345,7 +345,7 @@ pin without relabeling those historical observations.
 Primary language reference: Bąk et al., *Clafer: unifying class and feature
 modeling*, Software & Systems Modeling 15, 811–845 (2016), online 2014,
 [DOI 10.1007/s10270-014-0441-1](https://doi.org/10.1007/s10270-014-0441-1).
-The upstream [source map](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/sources.md)
+The upstream [source map](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/sources.md)
 records the inspected 37-page publisher e-offprint, SHA-256
 `653fc7868637680c44b6176d8ff643ec20149534fe1681ea4fc4ce636db76f2d`.
 Its one-based PDF positions include two cover sheets. The paper is not
@@ -375,14 +375,14 @@ source-register references, not imported requirement IDs.
 
 | ID | Inspected source / declarations | Use and limit |
 | --- | --- | --- |
-| S1 | [EffectiveCore](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/EffectiveCore.lean): `WellFormed`, `Supported`; [Admission](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Verification/Admission.lean): `coreChecks`, `supportChecks`, `certificate_exists`; [comparison audit](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/resolved-ir-comparison.md) | Exact M1 domain. [Bridge](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/Bridge.lean) and [Representation](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Verification/Representation.lean) supply selected structural results; no Alloy or frontend theorem. |
-| S2 | [Syntax](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Syntax.lean): `Defaults`, `GroupCard.childDefault`, `AST.WellFormed`; [Compile contract](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/compile.md) | Resolved/defaulted input, distinct IDs/names, role and attachment identity. Positive-map support is an additional Compile precondition, not a universal source-language restriction. |
-| S3 | [Inherited realization](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/inherited-realization.md), [Realization core](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/Realization.lean): `Core.Selected`, `View`, `Satisfies` | Selected explicit abstracts, ordinary fields, realization ranks, original links and Appendix 6 d01–d26/c01–c12; does not expand M1's finite checker. |
-| S4 | [Typed core](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Constraints/Typing.lean): every `Expr`, `Arithmetic`, `SetOp` constructor; [denotation](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/constraint-denotation.md), [preservation](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/constraint-preservation.md) | Independent partial meanings, finite cardinality operands and exact integer singleton extraction. Mathematical integer realization is not Alloy's bounded Int. |
+| S1 | [EffectiveCore](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/EffectiveCore.lean): `WellFormed`, `Supported`; [Admission](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Verification/Admission.lean): `coreChecks`, `supportChecks`, `certificate_exists`; [comparison audit](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/resolved-ir-comparison.md) | Exact M1 domain. [Bridge](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/Bridge.lean) and [Representation](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Verification/Representation.lean) supply selected structural results; no Alloy or frontend theorem. |
+| S2 | [Syntax](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Syntax.lean): `Defaults`, `GroupCard.childDefault`, `AST.WellFormed`; [Compile contract](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/compile.md) | Resolved/defaulted input, distinct IDs/names, role and attachment identity. Positive-map support is an additional Compile precondition, not a universal source-language restriction. |
+| S3 | [Inherited realization](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/inherited-realization.md), [Realization core](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Semantics/Realization.lean): `Core.Selected`, `View`, `Satisfies` | Selected explicit abstracts, ordinary fields, realization ranks, original links and Appendix 6 d01–d26/c01–c12; does not expand M1's finite checker. |
+| S4 | [Typed core](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Constraints/Typing.lean): every `Expr`, `Arithmetic`, `SetOp` constructor; [denotation](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/constraint-denotation.md), [preservation](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/constraint-preservation.md) | Independent partial meanings, finite cardinality operands and exact integer singleton extraction. Mathematical integer realization is not Alloy's bounded Int. |
 | S5 | Haskell [grammar](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/clafer.cf), [desugarer](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Intermediate/Desugarer.hs), [inheritance resolver](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Intermediate/ResolverInheritance.hs) | Constructor/surface inventory and compatibility guide. The architecture's whitelist excludes behavior and wider static extensions. Defaults are selected from S2, with discrepancies retained. |
-| S6 | Haskell [IR](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Intermediate/Intclafer.hs), [static Alloy generator](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Generator/Alloy.hs), [positive fixtures](https://github.com/gsdlab/clafer/tree/f6ca5b887d7bacc09915c6fc0278064c8371beac/test/positive), [regressions](https://github.com/gsdlab/clafer/tree/f6ca5b887d7bacc09915c6fc0278064c8371beac/test/regression) | Comparison evidence for the [oracle tooling](oracles.md) and [candidate comparisons](comparison.md). Same-generation JSON/Alloy receipt required by the upstream [import contract](https://github.com/kbak/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/resolved-import.md); equal filenames/hashes of source alone do not pair outputs. |
+| S6 | Haskell [IR](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Intermediate/Intclafer.hs), [static Alloy generator](https://github.com/gsdlab/clafer/blob/f6ca5b887d7bacc09915c6fc0278064c8371beac/src/Language/Clafer/Generator/Alloy.hs), [positive fixtures](https://github.com/gsdlab/clafer/tree/f6ca5b887d7bacc09915c6fc0278064c8371beac/test/positive), [regressions](https://github.com/gsdlab/clafer/tree/f6ca5b887d7bacc09915c6fc0278064c8371beac/test/regression) | Comparison evidence for the [oracle tooling](oracles.md) and [candidate comparisons](comparison.md). Same-generation JSON/Alloy receipt required by the upstream [import contract](https://github.com/gsdlab/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/resolved-import.md); equal filenames/hashes of source alone do not pair outputs. |
 | S7 | [Official Alloy reference](https://alloytools.org/spec.html), especially Commands, Integer Expressions and signature/field semantics; [pinned A4Options](https://github.com/AlloyTools/org.alloytools.alloy/blob/794226dd07b536fe35c5ca44b529417183cd629b/org.alloytools.alloy.core/src/main/java/edu/mit/csail/sdg/translator/A4Options.java) | Independent target guide. Finite scopes, signed bitwidth and overflow behavior must be modeled explicitly. The live reference is not immutable; the [target contract](alloy-core.md) records construct-by-construct correspondence and retained source identity against the pinned distribution. |
-| S8 | [Bounded comparison](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/bounded-comparison.md), [complete telematics](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/telematics.md) | Exact-candidate/mutation policy and complete model inventory. Haskell Telematics fixtures differ from the printed model and cannot replace its twelve-body/final-selection inventory. |
+| S8 | [Bounded comparison](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/bounded-comparison.md), [complete telematics](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/telematics.md) | Exact-candidate/mutation policy and complete model inventory. Haskell Telematics fixtures differ from the printed model and cannot replace its twelve-body/final-selection inventory. |
 
 ## Discrepancies and reviewed upgrades
 
@@ -675,8 +675,8 @@ native algorithms and interpretation proofs from the full-profile components.
 The [behavioral compiler contract](behavioral.md) uses the accepted
 [main dependency](#accepted-semantics-main-dependency). The stable source
 locators below were inspected at `6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4`, the
-[accepted surface integration](https://github.com/kbak/clafer-semantics/pull/147).
-The original [profile adoption](https://github.com/kbak/clafer-semantics/pull/131)
+[accepted surface integration](https://github.com/gsdlab/clafer-semantics/pull/147).
+The original [profile adoption](https://github.com/gsdlab/clafer-semantics/pull/131)
 was accepted at `a260e69e0ce44d47220dc629f5526ab8bce28d8a`. The newer contract
 revision contains the accepted trace, signed-formula, structural/partial-atom,
 surface and finite-verification work. S7 retains those meanings and adds generic
@@ -684,12 +684,12 @@ qualification APIs; compiler qualification retains its own acceptance gate.
 
 | Accepted upstream interface at the installed pin | Downstream use and limit |
 | --- | --- |
-| [Profile and B01–B32](https://github.com/kbak/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/docs/behavioral-profile.md) | Completion inventory, source locators, D1–D5 and two-repository gates |
-| [Trace/snapshot foundation](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-traces.md) | Shared identities, fixed parents, live projection and actual common-fragment assumptions |
-| [Signed formulas/environments](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-formulas.md) | Parent cancellation, capture/current navigation, normalization/lowering; mathematical translations are not a production executable normalizer |
-| [Structural/partial atoms](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-structure.md) | Richer inheritance/references, groups, integer observations, strict temporal definedness and initializer disposition |
-| [Surface reductions](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-surface.md) | Modifiers, transitions, thirty pattern cells, assertions/scenarios; parsing and target preservation remain downstream |
-| [Finite verification](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-verification.md) | Lasso unfolding, history and exact checking; generic observation agreement still requires concrete adapter proofs |
+| [Profile and B01–B32](https://github.com/gsdlab/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/docs/behavioral-profile.md) | Completion inventory, source locators, D1–D5 and two-repository gates |
+| [Trace/snapshot foundation](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-traces.md) | Shared identities, fixed parents, live projection and actual common-fragment assumptions |
+| [Signed formulas/environments](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-formulas.md) | Parent cancellation, capture/current navigation, normalization/lowering; mathematical translations are not a production executable normalizer |
+| [Structural/partial atoms](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-structure.md) | Richer inheritance/references, groups, integer observations, strict temporal definedness and initializer disposition |
+| [Surface reductions](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-surface.md) | Modifiers, transitions, thirty pattern cells, assertions/scenarios; parsing and target preservation remain downstream |
+| [Finite verification](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-verification.md) | Lasso unfolding, history and exact checking; generic observation agreement still requires concrete adapter proofs |
 
 Behavioral primary reference: Juodisius et al., *Clafer: Lightweight Modeling of
 Structure, Behaviour, and Variability*, Programming 3(1), article 2 (2019),
@@ -813,7 +813,7 @@ closed union correspondence, exact output, warning evidence, static/backend
 separation, the retained top-level `this.item` parser failure and the live-union-target
 soundness discrepancy (original SAT versus explicit bounded UNSAT). No native Lean
 expression-valued reference support or upstream resolved-import change is adopted.
-The [accepted comparison review](https://github.com/kbak/clafer-compiler-lean/issues/95)
+The [accepted comparison review](https://github.com/gsdlab/clafer-compiler-lean/issues/95)
 retains those limits; any later release delta still requires separate review.
 
 The [official Alloy 6 reference](https://alloytools.org/alloy6.html) supplies the
@@ -875,8 +875,8 @@ semantic definitions or Haskell code are vendored.
 The [resolved temporal runtime](temporal-runtime.md) uses the unchanged APIs
 inspected at `6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4`. Its executable adapter
 uses and proves agreement with
-[`Clafer/Behavioral/Lowering.lean`](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Behavioral/Lowering.lean),
-[`Verification.lean`](https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Behavioral/Verification.lean)
+[`Clafer/Behavioral/Lowering.lean`](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Behavioral/Lowering.lean),
+[`Verification.lean`](https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/Clafer/Behavioral/Verification.lean)
 and their imported finite set adapter. The lowering equations are adapted from
 that MIT source; source meanings and finite evaluation remain upstream imports.
 The pinned MIT `scripts/verification/relation.py` supplies whole-graph
@@ -1026,7 +1026,7 @@ rules cover their accepted meanings separately.
 
 The source integration was qualified against accepted S7 commit
 `5182c8f5884eddfd8bff8a26b493a8550f0162b6`, accepted through
-[upstream qualification](https://github.com/kbak/clafer-semantics/issues/129).
+[upstream qualification](https://github.com/gsdlab/clafer-semantics/issues/129).
 The delta from `6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4` adds
 `Composition`, `PartialLowering`, `FinitePartial`, `FiniteComposition` and
 `QualificationExamples`, with their documentation and test inventory. Existing
@@ -1051,11 +1051,11 @@ The [source workflow](behavioral-source.md#exact-comparison-and-replay) reuses t
 accepted full encoder, strict Analyzer table reader, phase clock and global graph
 comparison. Its executable Python reference reads the exported source expression
 constructors, not target formulas. Equations follow accepted S7
-[`Denotation`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Denotation.lean),
-[`PartialObservation`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/PartialObservation.lean),
-[`Lifetime`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Lifetime.lean),
-[`Modifiers`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Modifiers.lean)
-and [`Structural.Keys`](https://github.com/kbak/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Structural.lean).
+[`Denotation`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Denotation.lean),
+[`PartialObservation`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/PartialObservation.lean),
+[`Lifetime`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Lifetime.lean),
+[`Modifiers`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Modifiers.lean)
+and [`Structural.Keys`](https://github.com/gsdlab/clafer-semantics/blob/5182c8f5884eddfd8bff8a26b493a8550f0162b6/Clafer/Behavioral/Structural.lean).
 This reference is tested, not kernel proved or a certified S7 adapter. Its review
 boundary remains explicit alongside the separate compiler proofs.
 
@@ -1063,7 +1063,7 @@ The revision-qualified c7 exact comparison retains the inherited set-key
 counterexample described in the source workflow. Source `Keys` already covers
 inherited reference kinds in each concrete containment fiber; the Haskell output
 omits this obligation. Its SAT result is a discrepancy, not a new accepted source
-meaning. The [accepted C10 review](https://github.com/kbak/clafer-compiler-lean/issues/79)
+meaning. The [accepted C10 review](https://github.com/gsdlab/clafer-compiler-lean/issues/79)
 retains this limitation without changing source semantics.
 
 ## Accepted semantics-main dependency
@@ -1071,9 +1071,9 @@ retains this limitation without changing source semantics.
 The earlier dependency baseline is immutable upstream main
 `a450a8062d832fa188794717cf35bc0f60d776f8`, with its accepted
 [0.5.8 release adapter and v2 profile](#clafer-058-source-and-replay),
-[production initializer semantics](https://github.com/kbak/clafer-semantics/pull/179),
-[temporal-let capture disposition](https://github.com/kbak/clafer-semantics/pull/181)
-and earlier [absent-reference results](https://github.com/kbak/clafer-semantics/pull/176).
+[production initializer semantics](https://github.com/gsdlab/clafer-semantics/pull/179),
+[temporal-let capture disposition](https://github.com/gsdlab/clafer-semantics/pull/181)
+and earlier [absent-reference results](https://github.com/gsdlab/clafer-semantics/pull/176).
 Current comparison tools use the qualified 0.5.8 profile; historical static
 and behavioral profiles retain their original revisions and adapters.
 
@@ -1085,7 +1085,7 @@ transport examples. The historical strict constant-initializer interpretation
 is retained as `Initializers.Legacy`; source headers adopt the production
 inactive-head guard. `LetCapture` records value capture across time, distinct from
 reference substitution. Full compiler observations preserve that accepted rule.
-The [upstream initializer contract](https://github.com/kbak/clafer-semantics/blob/a18890612e38872f3fb5842ed323042aea34e1ed/docs/behavioral-initializers.md)
+The [upstream initializer contract](https://github.com/gsdlab/clafer-semantics/blob/a18890612e38872f3fb5842ed323042aea34e1ed/docs/behavioral-initializers.md)
 is authoritative for classification, original RHS environments, conjunctive
 inheritance, static compatibility and finality assumptions.
 
@@ -1133,7 +1133,7 @@ richer structural admission, effective modifiers, exact context selection,
 history-aware observations, finite identity/range capacity and the documented
 static correspondence premises. The Python full-source observer remains a tested
 adapter, not a kernel-certified finite evaluator. The
-[upstream qualification inventory](https://github.com/kbak/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/behavioral-qualification.md)
+[upstream qualification inventory](https://github.com/gsdlab/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/behavioral-qualification.md)
 records the exact APIs and assumptions. Earlier locators remain at their inspected
 revisions; new tool receipts must match this installed pin.
 
@@ -1141,7 +1141,7 @@ The current source profile is `behavioral-0.5.8/v2`, retaining D1–D5 and the
 explicit exclusions registered above. Historical `af858ec` and c7 receipts remain
 replayable with their original identities. The accepted c7 comparison retains inherited-set duplicate targets,
 live-union-target disagreement and root-navigation rejection. The upstream
-[source ledger](https://github.com/kbak/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/sources.md)
+[source ledger](https://github.com/gsdlab/clafer-semantics/blob/f00e5dacb07eed51026f69fcf699683210d394d3/docs/sources.md)
 classifies subsequent `eb2f653a02979d0db35451ed6abf131eaf7c355a` and
 `8cfa0f3740f1cfb515f9862bc8993b826fa08a67` as build, documentation and negative-fixture
 changes. Those historical ledger entries are not the basis for current
@@ -1150,11 +1150,11 @@ changes. Those historical ledger entries are not the basis for current
 ## Rich/core and past candidate
 
 The preceding rich/core semantics pin was
-[3c63d76](https://github.com/kbak/clafer-semantics/commit/3c63d760be99741617c6af539a9e304909d18b26),
+[3c63d76](https://github.com/gsdlab/clafer-semantics/commit/3c63d760be99741617c6af539a9e304909d18b26),
 covering parent-lifetime past definitions, partial domains, history-aware finite
 checking and initializer core lowering. It preserves the behavioral paper §5,
 Definitions 3–5 and §6.1 attachment/binding rules and explicitly extends past
-syntax. Independent acceptance is tracked in [semantics #189](https://github.com/kbak/clafer-semantics/pull/189).
+syntax. Independent acceptance is tracked in [semantics #189](https://github.com/gsdlab/clafer-semantics/pull/189).
 
 The supplementary Haskell rich/core reference is
 [the tagged 0.6.1 compiler](https://github.com/gsdlab/clafer/tree/2e7ac7ee09ab52b346e1eb5a6537bee598082793),
@@ -1171,8 +1171,8 @@ Lean's resolved JSON interfaces from Haskell's explicit Clafer syntax, and
 ## Finality core reduction
 
 The finality reduction was accepted at immutable upstream main
-[`773ecf6a511c0110f89b54acdcfddc777f516898`](https://github.com/kbak/clafer-semantics/commit/773ecf6a511c0110f89b54acdcfddc777f516898),
-which adds [modifier lowering](https://github.com/kbak/clafer-semantics/pull/195)
+[`773ecf6a511c0110f89b54acdcfddc777f516898`](https://github.com/gsdlab/clafer-semantics/commit/773ecf6a511c0110f89b54acdcfddc777f516898),
+which adds [modifier lowering](https://github.com/gsdlab/clafer-semantics/pull/195)
 to the rich/core and past baseline. It preserves the earlier meanings and exposes
 `Modifiers.lowerCore`, `lowerCore_partial_agrees`, `lowerCore_agrees` and
 `loweredHolds_iff`. The compiler reuses the existing executable captured-set
@@ -1195,14 +1195,14 @@ finite attachment specialization, version migration and proof/runtime boundaries
 ## Aggregate abstract multiplicity
 
 Aggregate multiplicity was accepted at
-[6093ed5](https://github.com/kbak/clafer-semantics/commit/6093ed5ac584ddc5d110c094e3da914897725d6b),
+[6093ed5](https://github.com/gsdlab/clafer-semantics/commit/6093ed5ac584ddc5d110c094e3da914897725d6b),
 accepted for abstract multiplicity through
-[semantics #196](https://github.com/kbak/clafer-semantics/pull/196).
+[semantics #196](https://github.com/gsdlab/clafer-semantics/pull/196).
 `Clafer/Semantics/AbstractMultiplicity.lean` defines authored ranges, global heads,
 per-parent fibers and finite cardinality characterizations;
 `Clafer/Behavioral/AbstractMultiplicity.lean` defines source projection,
 every-state obligations and static snapshot/constant-trace agreement. The
-[upstream contract](https://github.com/kbak/clafer-semantics/blob/6093ed5ac584ddc5d110c094e3da914897725d6b/docs/abstract-multiplicity.md)
+[upstream contract](https://github.com/gsdlab/clafer-semantics/blob/6093ed5ac584ddc5d110c094e3da914897725d6b/docs/abstract-multiplicity.md)
 distinguishes this extension from historical parentless-local vacuity.
 
 The installed pin also includes the accepted
@@ -1223,33 +1223,33 @@ M1 normalization contract remains unchanged.
 ## Explicit initializer clock selection
 
 The installed semantics pin is
-[`1749f3e`](https://github.com/kbak/clafer-semantics/commit/1749f3e62c22fc3903145897681d14c36169bdf5).
-The [accepted clock extension](https://github.com/kbak/clafer-semantics/pull/197)
+[`1749f3e`](https://github.com/gsdlab/clafer-semantics/commit/1749f3e62c22fc3903145897681d14c36169bdf5).
+The [accepted clock extension](https://github.com/gsdlab/clafer-semantics/pull/197)
 adds optional authored selection to `Initializers.Classification.classify` and
 `Structure.elaborate`. `ClockSelection` composes the original declaration view,
 guarded lowering and aggregate obligations. The lifetime and attachment rules
 come from behavioral paper §5 Definitions 3–5 and §6.1. Explicit timing
 independent of multiplicity is an extension. The
-[upstream contract](https://github.com/kbak/clafer-semantics/blob/1749f3e62c22fc3903145897681d14c36169bdf5/docs/behavioral-initializers.md#explicit-clocks-and-static-agreement)
+[upstream contract](https://github.com/gsdlab/clafer-semantics/blob/1749f3e62c22fc3903145897681d14c36169bdf5/docs/behavioral-initializers.md#explicit-clocks-and-static-agreement)
 records the scalar and static-agreement premises. The
 [compiler grammar](behavioral-frontend.md#explicit-initializer-clocks) adopts the
-two spellings from the [grammar discussion](https://github.com/kbak/clafer-semantics/issues/194#issuecomment-6949122683).
+two spellings from the [grammar discussion](https://github.com/gsdlab/clafer-semantics/issues/194#issuecomment-6949122683).
 The pinned historical Haskell profiles supply shorthand comparisons. The
 extension is qualified separately with authored witnesses and exact Alloy runs.
 
 ## Unbounded k-induction and Z3 trace verification
 
-The installed semantics pin [`486db69a`](https://github.com/kbak/clafer-semantics/commit/486db69a533f4ec66fd763cc1bac47e402dc8e76)
-includes the [unbounded `k`-induction and temporal tester formalization](https://github.com/kbak/clafer-semantics/pull/431),
-the [let-capture rewrite and equality-mode theorems](https://github.com/kbak/clafer-semantics/pull/435)
+The installed semantics pin [`486db69a`](https://github.com/gsdlab/clafer-semantics/commit/486db69a533f4ec66fd763cc1bac47e402dc8e76)
+includes the [unbounded `k`-induction and temporal tester formalization](https://github.com/gsdlab/clafer-semantics/pull/431),
+the [let-capture rewrite and equality-mode theorems](https://github.com/gsdlab/clafer-semantics/pull/435)
 (`Clafer/Behavioral/LetCapture.lean`),
-the [1-step guarded safety extension](https://github.com/kbak/clafer-semantics/pull/437)
+the [1-step guarded safety extension](https://github.com/gsdlab/clafer-semantics/pull/437)
 (`Clafer/Behavioral/TemporalTester.lean`, `Clafer/Behavioral/ModelVerification.lean`),
-the [temporal per-parent capacity bounds and static-final chain theorems](https://github.com/kbak/clafer-semantics/pull/438)
+the [temporal per-parent capacity bounds and static-final chain theorems](https://github.com/gsdlab/clafer-semantics/pull/438)
 (`Clafer/Behavioral/CapacityBounds.lean`, `Clafer/Behavioral/CapacityPoolRestriction.lean`, `Clafer/Behavioral/LeafQuotient.lean`),
-the [filtered comprehension aggregate and D3 guarded-sum lowering formalization](https://github.com/kbak/clafer-semantics/pull/449)
+the [filtered comprehension aggregate and D3 guarded-sum lowering formalization](https://github.com/gsdlab/clafer-semantics/pull/449)
 (`Clafer/Behavioral/FilteredAggregate.lean`),
-and the [static per-parent atom partitioning and temporal first-appearance sibling-slot symmetry-breaking theorems](https://github.com/kbak/clafer-semantics/pull/453)
+and the [static per-parent atom partitioning and temporal first-appearance sibling-slot symmetry-breaking theorems](https://github.com/gsdlab/clafer-semantics/pull/453)
 (`Clafer/Behavioral/SymmetryBreaking.lean`).
 The update is strictly additive over the existing `Clafer.Behavioral` semantics,
 with unchanged Lean toolchain (`v4.36.0`), Mathlib (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`),

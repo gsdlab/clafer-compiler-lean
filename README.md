@@ -1,7 +1,7 @@
 # Clafer Compiler Lean
 
-[![CI](https://github.com/kbak/clafer-compiler-lean/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kbak/clafer-compiler-lean/actions/workflows/ci.yml)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/kbak/clafer-compiler-lean)
+[![CI](https://github.com/gsdlab/clafer-compiler-lean/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gsdlab/clafer-compiler-lean/actions/workflows/ci.yml)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gsdlab/clafer-compiler-lean)
 
 A [Clafer](https://www.clafer.org/)-to-Alloy compiler for structural and behavioral
 models, written in Lean 4, with machine-checked preservation proofs for its supported model representations.
@@ -13,12 +13,12 @@ static or temporal Alloy under separate explicit profiles and bounds. Compilatio
 does not run a solver.
 
 [Documentation](docs/intent.md#documentation-map) · [Contributing](CONTRIBUTING.md) ·
-[Issues](https://github.com/kbak/clafer-compiler-lean/issues) · [MIT license](LICENSE)
+[Issues](https://github.com/gsdlab/clafer-compiler-lean/issues) · [MIT license](LICENSE)
 
 ## Purpose and verification
 
 This project connects the independent mathematical specifications in
-[Clafer Semantics](https://github.com/kbak/clafer-semantics) to a working native
+[Clafer Semantics](https://github.com/gsdlab/clafer-semantics) to a working native
 compiler. Its purpose is to establish which valid configurations the translation
 preserves, under which assumptions, using machine-checked proofs and execution
 tests. The compiler and proofs provide a reference for future implementations
@@ -54,7 +54,7 @@ guarantees, assumptions and theorem links, followed by reuse and comparison find
 | Native source and resolved-IR commands, diagnostics and explicit bounds | [CLI](docs/cli.md) |
 | Complete supported Appendix 6 telematics model and reproducible validation | [Pipeline evidence](docs/pipeline.md), [qualification](docs/qualification.md) |
 
-[Clafer Semantics](https://github.com/kbak/clafer-semantics) supplies independent
+[Clafer Semantics](https://github.com/gsdlab/clafer-semantics) supplies independent
 source meanings and reusable proofs as a commit-pinned Lake dependency. The
 [Haskell compiler](https://github.com/gsdlab/clafer) guides syntax and compatibility
 comparisons. Their roles and immutable revisions are in the [source register](docs/sources.md).

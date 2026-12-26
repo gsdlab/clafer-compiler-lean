@@ -91,7 +91,7 @@ using 0 and 1. Separate structural and expression theorems cannot establish a
 whole-model result without a compatible carrier. Likewise, a restricted synthetic
 primitive multiplicity would conflict with the full integer domain.
 
-The [integer-carrier review](https://github.com/kbak/clafer-compiler-lean/pull/44)
+The [integer-carrier review](https://github.com/gsdlab/clafer-compiler-lean/pull/44)
 records this choice. The counterexample remains a regression against incomplete
 elaboration; upstream meanings and the guarded M1 API are unchanged.
 

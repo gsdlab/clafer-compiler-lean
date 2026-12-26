@@ -4,7 +4,7 @@ Security fixes apply to `main`. There are no supported stable releases.
 Qualification bundles are review artifacts, not supported releases.
 
 Report sensitive issues to `@kbak` through this repository's
-[private reporting form](https://github.com/kbak/clafer-compiler-lean/security/advisories/new).
+[private reporting form](https://github.com/gsdlab/clafer-compiler-lean/security/advisories/new).
 Include the revision, platform, impact and a minimal reproducer. The form requires
 a GitHub account. Use the same private route for conduct concerns. Do not include
 credentials or publish sensitive details in public issues.

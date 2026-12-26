@@ -124,7 +124,7 @@ and resolved model; it does not independently check that a new parser produces
 the right model. Decoding external solver output also remains a tested boundary.
 The [technical contract](temporal-runtime.md) records these assumptions.
 For the broader conceptual picture, read
-[From structure to behavior](https://github.com/kbak/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/structure-and-behavior.md).
+[From structure to behavior](https://github.com/gsdlab/clafer-semantics/blob/bbf81e44beca6eb6c4ff3f0e87516b15be59676e/docs/structure-and-behavior.md).
 
 ## Run the exercise
 

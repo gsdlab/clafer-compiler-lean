@@ -36,9 +36,9 @@ requirements, source, tests and links together. Run `ib check` and retain extern
 evidence before handoff. Exit 4 leaves semantic review pending. Do not weaken
 scope or coverage to pass. Scope adoption and amendments require explicit review.
 
-Search issues before creating work; use `python3 scripts/tickets.py`. Maintainers
-track status in the [Project](https://github.com/users/kbak/projects/3); contributors
-without Project access can use `--no-project`. Keep acceptance criteria and status
+Search issues before creating work; use `python3 scripts/tickets.py`. Work is
+tracked in public issues (optional GitHub Project board sync activates when
+configured in `.github/project.json`; `--no-project` skips board calls). Keep acceptance criteria and status
 current. Planning tickets do not authorize implementation. In IntentMade,
 only the coordinator runs credential-bearing ticket operations. Keep credentials,
 private deployment paths and runtime state outside source.

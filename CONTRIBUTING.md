@@ -11,7 +11,7 @@ for supported features and their evidence.
 
 ## Issues and pull requests
 
-Search [existing issues](https://github.com/kbak/clafer-compiler-lean/issues) first.
+Search [existing issues](https://github.com/gsdlab/clafer-compiler-lean/issues) first.
 For bugs, include the compiler revision, input, expected result and actual result.
 For proposed features, describe scope, acceptance criteria, validation, affected
 requirements, source references and dependencies.

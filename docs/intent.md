@@ -45,7 +45,7 @@ the upstream historical checkpoint.
 
 The [qualification inventory](qualification.md#feature-and-evidence-inventory)
 links each supported feature to its contract and evidence. Each generated
-qualification candidate needs independent semantic review. The [roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4)
+qualification candidate needs independent semantic review. The [roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4)
 and linked issues retain delivery and acceptance history.
 
 New compiler features require explicit selection and accepted dependencies.
@@ -118,7 +118,7 @@ at their existing boundaries.
 
 ## Delivery and selected language scope
 
-The [roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4) delivers:
+The [roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4) delivers:
 
 - **M0:** reviewed contracts, then a reproducible build and comparison tools.
 - **M1:** the exact upstream guarded effective structural core, compiled through

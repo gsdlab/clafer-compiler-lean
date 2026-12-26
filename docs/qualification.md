@@ -117,11 +117,11 @@ including drafts and synchronized updates. Routine main checks remain unchanged.
 Scheduled full qualification uses `main`; solver suites keep separate jobs and
 their existing concurrency and query deadlines.
 
-The [final gate](https://github.com/kbak/clafer-compiler-lean/issues/80) retains
+The [final gate](https://github.com/gsdlab/clafer-compiler-lean/issues/80) retains
 the frozen compiler baseline, source/API delta, full IntentBond evidence,
 required hosted checks, review disposition and actual merged commit identities.
-The [compiler](https://github.com/kbak/clafer-compiler-lean/issues/69) and
-[semantics](https://github.com/kbak/clafer-semantics/issues/122) roadmap matrices
+The [compiler](https://github.com/gsdlab/clafer-compiler-lean/issues/69) and
+[semantics](https://github.com/gsdlab/clafer-semantics/issues/122) roadmap matrices
 must account for every required feature and accepted dependency. Open work outside
 the selected profile does not silently expand or narrow it. Publication of a PR,
 passing automation and IntentBond exit 4 do not constitute merge acceptance.
@@ -359,7 +359,7 @@ acceptance.
 
 ## Retaining and retrieving evidence
 
-The [CI workflow](https://github.com/kbak/clafer-compiler-lean/actions/workflows/ci.yml)
+The [CI workflow](https://github.com/gsdlab/clafer-compiler-lean/actions/workflows/ci.yml)
 retains check logs and comparison evidence for 30 days. Use the run associated
 with the exact commit under review; a passing run for an earlier revision does
 not qualify later changes. Public artifacts omit compiled probes and preserve

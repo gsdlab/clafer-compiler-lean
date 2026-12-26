@@ -390,13 +390,13 @@ after closure, reopening, dependency or scope changes. This is manual reconcilia
 
 Final gates, in order:
 
-1. S7 ([upstream qualification](https://github.com/kbak/clafer-semantics/issues/129))
+1. S7 ([upstream qualification](https://github.com/gsdlab/clafer-semantics/issues/129))
    accepts the full semantic candidate and source-profile disposition.
 2. C10 accepts the full compiler candidate against S7's immutable behavioral SHA,
    all matrix rows, static regressions, behavioral proofs and exact comparisons.
    Include complete representative models and their deliberate counterexamples,
    and measure compilation/checking costs with explicit scopes, steps and tool versions.
-3. S8 ([upstream main integration](https://github.com/kbak/clafer-semantics/issues/130))
+3. S8 ([upstream main integration](https://github.com/gsdlab/clafer-semantics/issues/130))
    requires S7 and C10, reconciles main, revalidates and obtains concrete merge review.
 4. C11 pins the **actual merged upstream main SHA**, updates source/manifest/contracts,
    reruns full static and behavioral qualification and obtains concrete compiler
@@ -406,20 +406,20 @@ Retain historical SoSyM/static receipts, and review the delta from the pinned 0.
 candidate before adopting a later release. The first slice, contract acceptance
 and an IntentBond exit 4 do not authorize main merges, tags or binary releases.
 
-[roadmap]: https://github.com/kbak/clafer-compiler-lean/issues/69
-[profile]: https://github.com/kbak/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/docs/behavioral-profile.md
-[formulas]: https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-formulas.md
-[surface]: https://github.com/kbak/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-surface.md
-[C2]: https://github.com/kbak/clafer-compiler-lean/issues/71
-[C3]: https://github.com/kbak/clafer-compiler-lean/issues/72
-[C4]: https://github.com/kbak/clafer-compiler-lean/issues/73
-[C5]: https://github.com/kbak/clafer-compiler-lean/issues/74
-[C6]: https://github.com/kbak/clafer-compiler-lean/issues/75
-[C7]: https://github.com/kbak/clafer-compiler-lean/issues/76
-[C8]: https://github.com/kbak/clafer-compiler-lean/issues/77
-[C9]: https://github.com/kbak/clafer-compiler-lean/issues/78
-[C10]: https://github.com/kbak/clafer-compiler-lean/issues/79
-[C11]: https://github.com/kbak/clafer-compiler-lean/issues/80
+[roadmap]: https://github.com/gsdlab/clafer-compiler-lean/issues/69
+[profile]: https://github.com/gsdlab/clafer-semantics/blob/a450a8062d832fa188794717cf35bc0f60d776f8/docs/behavioral-profile.md
+[formulas]: https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-formulas.md
+[surface]: https://github.com/gsdlab/clafer-semantics/blob/6d04d6c856a8b86fafa58ff8f9d8ddc898bbd0f4/docs/behavioral-surface.md
+[C2]: https://github.com/gsdlab/clafer-compiler-lean/issues/71
+[C3]: https://github.com/gsdlab/clafer-compiler-lean/issues/72
+[C4]: https://github.com/gsdlab/clafer-compiler-lean/issues/73
+[C5]: https://github.com/gsdlab/clafer-compiler-lean/issues/74
+[C6]: https://github.com/gsdlab/clafer-compiler-lean/issues/75
+[C7]: https://github.com/gsdlab/clafer-compiler-lean/issues/76
+[C8]: https://github.com/gsdlab/clafer-compiler-lean/issues/77
+[C9]: https://github.com/gsdlab/clafer-compiler-lean/issues/78
+[C10]: https://github.com/gsdlab/clafer-compiler-lean/issues/79
+[C11]: https://github.com/gsdlab/clafer-compiler-lean/issues/80
 
 The separately selected `behavioral-rich-core/1` extension is specified in
 [rich/core interchange](rich-core.md) and [past operators](past.md). It does not

@@ -1,9 +1,9 @@
 # Rich and core explicit models
 
 The selected extension `behavioral-rich-core/1` preserves modeling intent alongside
-resolved meaning. It uses the accepted [past semantics](https://github.com/kbak/clafer-semantics/pull/189),
-[native-search correction](https://github.com/kbak/clafer-semantics/pull/191) and
-[modifier core reduction](https://github.com/kbak/clafer-semantics/pull/195).
+resolved meaning. It uses the accepted [past semantics](https://github.com/gsdlab/clafer-semantics/pull/189),
+[native-search correction](https://github.com/gsdlab/clafer-semantics/pull/191) and
+[modifier core reduction](https://github.com/gsdlab/clafer-semantics/pull/195).
 The qualified `behavioral-0.5.8/v2` profile remains available and rejects new past
 syntax. The static frontend and first-slice JSON v1 retain their existing admission
 boundaries.

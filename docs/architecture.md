@@ -2,7 +2,7 @@
 
 This contract defines the selected structural language, interfaces, independent
 meanings and assurance obligations. The
-[structural roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4) retains
+[structural roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4) retains
 delivery dependencies and acceptance history.
 
 The [behavioral integration contract](behavioral.md) defines the separately

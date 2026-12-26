@@ -5,7 +5,7 @@ title: 'Clafer Compiler Lean'
 authors:
   - family-names: Bąk
     given-names: Kacper
-repository-code: 'https://github.com/kbak/clafer-compiler-lean'
+repository-code: 'https://github.com/gsdlab/clafer-compiler-lean'
 license: MIT
 abstract: 'A structural Clafer-to-Alloy compiler in Lean 4 with machine-checked preservation proofs against independent Clafer semantics, under explicit scope and representation assumptions.'
 keywords:

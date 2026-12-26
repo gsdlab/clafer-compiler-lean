@@ -1,6 +1,6 @@
 # Behavioral super-name lookup
 
-The [accepted lookup disposition](https://github.com/kbak/clafer-compiler-lean/pull/131)
+The [accepted lookup disposition](https://github.com/gsdlab/clafer-compiler-lean/pull/131)
 defines the implemented plain/inherited/qualified rules below. The
 [static resolution contract](resolution.md#declarative-lookup-and-defaults)
 remains separate from the richer
@@ -161,7 +161,7 @@ negative missing/ambiguous/path/cycle controls. Declaration coverage retains bot
 own and inherited declarations, their properties, ownership and defaults.
 
 The accepted upstream
-[initializer inheritance contract](https://github.com/kbak/clafer-semantics/blob/85875084ebc7b405bb57f0c4a4ee4f9042e5c758/docs/behavioral-initializers.md#production-transport-and-proof-domain)
+[initializer inheritance contract](https://github.com/gsdlab/clafer-semantics/blob/85875084ebc7b405bb57f0c4a4ee4f9042e5c758/docs/behavioral-initializers.md#production-transport-and-proof-domain)
 consumes resolved declarations. Its `Structure`/`Bundle` obligations conjoin
 while preserving each original environment, clock and complete declaration
 scope. A redefinition must not replace the inherited obligation, recapture its

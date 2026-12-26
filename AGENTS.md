@@ -8,7 +8,7 @@ This is a structural Clafer-to-Alloy compiler with a selected
 contract and manual intake gates. The [documentation map](docs/intent.md#documentation-map)
 and [qualification inventory](docs/qualification.md#feature-and-evidence-inventory)
 identify the delivered APIs, proof assumptions and testing boundaries. The
-[roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4) and linked issues
+[roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4) and linked issues
 record acceptance and dependencies.
 
 Do not implement compiler features until their owning task is selected and its

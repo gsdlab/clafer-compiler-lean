@@ -435,7 +435,7 @@ witness. Acceptance and any primary-pin amendment require independent review.
 ## PR113 union and root-binding candidate
 
 `behavioral-pr113-c7a2fb7/v1` is a separate comparison candidate selected by
-[union and root-binding qualification](https://github.com/kbak/clafer-compiler-lean/issues/95).
+[union and root-binding qualification](https://github.com/gsdlab/clafer-compiler-lean/issues/95).
 The [immutable profile](../scripts/oracles/pr113-c7-profile.json) and
 [complete four-commit delta](../tests/fixtures/pr113/c7-delta.json) preserve
 `behavioral-pr113-9a0f16e/v1`, the original temporal profile and the static pin.
@@ -536,7 +536,7 @@ processes, malformed inputs and timeouts remain failures, never skipped gates.
 
 Full assertion/encoder correctness, normalization and later release deltas remain
 separate review obligations. These historical source/tool observations supplied
-the [trace comparison](https://github.com/kbak/clafer-compiler-lean/issues/79).
+the [trace comparison](https://github.com/gsdlab/clafer-compiler-lean/issues/79).
 The source-format proof project was cancelled; reference explicit-output fixed
 points do not revive it or replace the distinct resolved M1 preservation proof.
 

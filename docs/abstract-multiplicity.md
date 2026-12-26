@@ -2,7 +2,7 @@
 
 Select `behavioral-abstract-multiplicity/1` in the behavioral bounds document.
 It extends `behavioral-rich-core/1` with the accepted upstream
-[abstract multiplicity contract](https://github.com/kbak/clafer-semantics/blob/6093ed5ac584ddc5d110c094e3da914897725d6b/docs/abstract-multiplicity.md).
+[abstract multiplicity contract](https://github.com/gsdlab/clafer-semantics/blob/6093ed5ac584ddc5d110c094e3da914897725d6b/docs/abstract-multiplicity.md).
 Historical behavioral profiles and the static `compile-source`/M1 normalization
 retain their existing meanings. Models without temporal syntax use the same
 extended source workflow; the generated obligations still hold at every state.

@@ -6,7 +6,7 @@ supported parts of Clafer. It takes a representation of the model and one
 candidate instance, then checks the candidate against the formal rules.
 
 This gives a compiler developer a practical use for the
-[Clafer formalization in Lean](https://github.com/kbak/clafer-semantics): test a
+[Clafer formalization in Lean](https://github.com/gsdlab/clafer-semantics): test a
 generator's answers without having to read or write Lean proofs first. The
 [Choco exercise](choco.md) applies this to actual output from the Java backend.
 Here we explain what the checker is deciding.

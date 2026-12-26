@@ -136,7 +136,7 @@ def validate(repo):
         'name': 'claferCompiler', 'version': '0.1.0',
         'defaultTargets': ['ClaferCompiler', 'CompilerTests', 'clafer-compiler'],
         'leanOptions': {'warningAsError': True},
-        'require': [{'name': 'clafer', 'git': 'https://github.com/kbak/clafer-semantics.git', 'rev': PIN}],
+        'require': [{'name': 'clafer', 'git': 'https://github.com/gsdlab/clafer-semantics.git', 'rev': PIN}],
         'lean_lib': [{'name': 'ClaferCompiler', 'globs': ['ClaferCompiler', 'ClaferCompiler.**']},
                      {'name': 'CompilerTests', 'globs': ['tests.**']}],
         'lean_exe': [{'name': 'clafer-compiler', 'root': 'Main'}],
@@ -210,7 +210,7 @@ def check_dependencies(repo):
         if sha != package['rev'] or dirty:
             raise ValueError(f'dependency differs from pin: {package["name"]}')
     clafer = next(p for p in packages if p['name'] == 'clafer')
-    if clafer['rev'] != PIN or clafer['url'] != 'https://github.com/kbak/clafer-semantics.git':
+    if clafer['rev'] != PIN or clafer['url'] != 'https://github.com/gsdlab/clafer-semantics.git':
         raise ValueError('clafer dependency differs from the source register')
     upstream = repo / '.lake/packages/clafer'
     if (upstream / 'lean-toolchain').read_text().strip() != TOOLCHAIN:

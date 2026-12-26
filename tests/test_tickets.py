@@ -24,7 +24,7 @@ class TicketTests(unittest.TestCase):
             with (
                 self.subTest(status=status),
                 patch.object(tickets, "gh", side_effect=[
-                    {"url": "https://github.com/kbak/clafer-compiler-lean/issues/70"},
+                    {"url": "https://github.com/gsdlab/clafer-compiler-lean/issues/70"},
                     {"id": "LIVE_ITEM"},
                     {"fields": [{
                         "id": "LIVE_FIELD", "name": "Status",
@@ -45,7 +45,7 @@ class TicketTests(unittest.TestCase):
     def test_missing_ready_option_does_not_write_another_status(self):
         with (
             patch.object(tickets, "gh", side_effect=[
-                {"url": "https://github.com/kbak/clafer-compiler-lean/issues/70"},
+                {"url": "https://github.com/gsdlab/clafer-compiler-lean/issues/70"},
                 {"id": "LIVE_ITEM"},
                 {"fields": [{"id": "LIVE_FIELD", "name": "Status",
                              "options": [{"id": "TODO", "name": "Todo"}]}]},

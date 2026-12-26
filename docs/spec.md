@@ -4,7 +4,7 @@ These requirements cover the compiler, its assurance boundaries and the reposito
 workflow. The [architecture](architecture.md) defines the selected structural
 fragment. Component contracts in the [documentation map](intent.md#documentation-map)
 record exact delivered APIs, proof assumptions and testing limits; the
-[roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4) retains task dependencies
+[roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4) retains task dependencies
 and acceptance history. The [behavioral contract](behavioral.md) specifies the
 implemented temporal profile separately from the static contracts.
 
@@ -17,9 +17,9 @@ profiles, their relationship to Clafer Semantics and the Haskell comparison comp
 their supported interfaces. Describe the implemented frontend, structural and
 expression encodings, checked serialization and preservation proofs with their
 explicit scope, numeric-range and representation assumptions. The
-[constraint-preservation review](https://github.com/kbak/clafer-compiler-lean/pull/41)
+[constraint-preservation review](https://github.com/gsdlab/clafer-compiler-lean/pull/41)
 records the finite-observation conditions; the
-[source-pipeline review](https://github.com/kbak/clafer-compiler-lean/pull/44)
+[source-pipeline review](https://github.com/gsdlab/clafer-compiler-lean/pull/44)
 records their composition into full source-model assurance. The current theorem
 contracts are in [constraint encoding](expression-encoding.md) and
 [source pipeline assurance](pipeline.md#composed-assurance).
@@ -1685,7 +1685,7 @@ behavioral implementation requirements above retain their component boundaries.
 New scope needs its own reviewed requirements and manual intake; this does not imply acceptance
 of the qualification candidate.
 
-The [roadmap](https://github.com/kbak/clafer-compiler-lean/issues/4) owns scheduling.
+The [roadmap](https://github.com/gsdlab/clafer-compiler-lean/issues/4) owns scheduling.
 Upstream requirement IDs retain their upstream repository namespace; citing a
 theorem or ticket does not import its coverage into this repository.
 
